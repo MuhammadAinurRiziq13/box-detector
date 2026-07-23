@@ -1,0 +1,7 @@
+path: D:/box-detector/energeek-cv-service/training/dataset
+train: images/train
+val: images/val
+nc: 2
+names:
+  - white_box
+  - blue_box
